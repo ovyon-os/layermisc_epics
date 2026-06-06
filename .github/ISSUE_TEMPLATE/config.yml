@@ -1,0 +1,20 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Feature Requests
+    url: https://github.com/ovyon/feature-requests/discussions
+    about: Suggest new features for OVYON OS
+  - name: Roadmap Repository
+    url: https://github.com/ovyon/roadmap
+    about: View strategic opportunities and high-level planning
+  - name: Bug Reports - Core
+    url: https://github.com/ovyon/core/issues/new/choose
+    about: Report bugs in OVYON OS Core
+  - name: Bug Reports - Frontend
+    url: https://github.com/ovyon/frontend/issues/new/choose
+    about: Report bugs in the OVYON OS Frontend
+  - name: Community Support
+    url: https://discord.gg/ovyon
+    about: Get help from the OVYON OS Community
+  - name: Documentation
+    url: https://www.ovyon.io/
+    about: Read the OVYON OS documentation
